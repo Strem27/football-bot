@@ -509,10 +509,10 @@ d81204c5ccbb5c398f828485430bd212,soccer_efl_champ,2026-12-29T19:45:00Z,Champions
 dd1720cb77d181b17fd0b9da9685f471,soccer_efl_champ,2026-12-29T19:45:00Z,Championship,Watford vs Wolverhampton Wanderers,2026-12-29 07:10,15,0.5731,mediana de 15 casas,Over,1.73,-1.14,EV < 2%,NO,0,0,0.7983,0.3490,2.5,0
 da614c397d7e606863247ea98b998b13,soccer_efl_champ,2026-12-29T20:00:00Z,Championship,Birmingham City vs Cardiff City,2026-12-29 07:10,16,0.5162,Pinnacle,Over,1.97,1.69,EV < 2%,NO,7,1,0.8883,0.5162,3.5,1
 3cbc4bf7f4501bec1088b15aa1fd19e7,soccer_efl_champ,2026-12-29T20:15:00Z,Championship,Southampton vs West Ham United,2026-12-29 07:10,7,0.3904,mediana de 7 casas,Under,1.58,-3.68,EV < 2%,NO,3,1,0.8246,0.3904,3.5,0
-dd26c58d8d16d61459d2f466db206ed5,soccer_epl,2026-12-30T19:30:00Z,EPL,Fulham vs Arsenal,2026-12-30 06:32,19,0.4973,Pinnacle,Under,2.00,0.54,EV < 2%,NO,,,0.7446,0.2778,2.5,
-614e16c3fea8e90c03ccb61f5f66eea7,soccer_epl,2026-12-30T19:30:00Z,EPL,Crystal Palace vs Bournemouth,2026-12-30 06:32,13,0.5486,mediana de 13 casas,Under,2.20,-0.70,EV < 2%,NO,,,0.7817,0.3252,2.5,
-59173e89b34c91bdb63264dfe7bc8d44,soccer_epl,2026-12-30T19:30:00Z,EPL,Coventry City vs Brentford,2026-12-30 06:32,13,0.6025,mediana de 13 casas,Over,1.66,0.02,EV < 2%,NO,,,0.8177,0.3790,2.5,
-f75d58e41afc77de7f5e1fbf892a579d,soccer_epl,2026-12-30T19:30:00Z,EPL,Manchester United vs Sunderland,2026-12-30 06:32,14,0.5805,mediana de 14 casas,Over,1.73,0.71,EV < 2%,NO,,,0.8033,0.3564,2.5,
-7173e037440dfe4d2677523af25d7a9c,soccer_epl,2026-12-30T19:30:00Z,EPL,Newcastle United vs Nottingham Forest,2026-12-30 06:32,19,0.5121,Pinnacle,Under,2.06,0.52,EV < 2%,NO,,,0.7555,0.2910,2.5,
-3a22512dccf13c475e6592e80fc898e3,soccer_epl,2026-12-30T20:15:00Z,EPL,Aston Villa vs Liverpool,2026-12-30 06:32,15,0.4558,mediana de 15 casas,Under,1.83,-0.41,EV < 2%,NO,,,0.8604,0.4558,3.5,
-9c2249676e25040a6e28e430b8067ed3,soccer_epl,2026-12-30T20:15:00Z,EPL,Ipswich Town vs Chelsea,2026-12-30 06:32,15,0.5501,mediana de 15 casas,Over,1.80,-0.79,EV < 2%,NO,,,0.7827,0.3265,2.5,
+dd26c58d8d16d61459d2f466db206ed5,soccer_epl,2026-12-30T19:30:00Z,EPL,Fulham vs Arsenal,2026-12-30 06:32,19,0.4973,Pinnacle,Under,2.00,0.54,EV < 2%,NO,3,1,0.7446,0.2778,2.5,1
+614e16c3fea8e90c03ccb61f5f66eea7,soccer_epl,2026-12-30T19:30:00Z,EPL,Crystal Palace vs Bournemouth,2026-12-30 06:32,13,0.5486,mediana de 13 casas,Under,2.20,-0.70,EV < 2%,NO,2,0,0.7817,0.3252,2.5,0
+59173e89b34c91bdb63264dfe7bc8d44,soccer_epl,2026-12-30T19:30:00Z,EPL,Coventry City vs Brentford,2026-12-30 06:32,13,0.6025,mediana de 13 casas,Over,1.66,0.02,EV < 2%,NO,4,1,0.8177,0.3790,2.5,1
+f75d58e41afc77de7f5e1fbf892a579d,soccer_epl,2026-12-30T19:30:00Z,EPL,Manchester United vs Sunderland,2026-12-30 06:32,14,0.5805,mediana de 14 casas,Over,1.73,0.71,EV < 2%,NO,2,0,0.8033,0.3564,2.5,0
+7173e037440dfe4d2677523af25d7a9c,soccer_epl,2026-12-30T19:30:00Z,EPL,Newcastle United vs Nottingham Forest,2026-12-30 06:32,19,0.5121,Pinnacle,Under,2.06,0.52,EV < 2%,NO,4,1,0.7555,0.2910,2.5,1
+3a22512dccf13c475e6592e80fc898e3,soccer_epl,2026-12-30T20:15:00Z,EPL,Aston Villa vs Liverpool,2026-12-30 06:32,15,0.4558,mediana de 15 casas,Under,1.83,-0.41,EV < 2%,NO,7,1,0.8604,0.4558,3.5,1
+9c2249676e25040a6e28e430b8067ed3,soccer_epl,2026-12-30T20:15:00Z,EPL,Ipswich Town vs Chelsea,2026-12-30 06:32,15,0.5501,mediana de 15 casas,Over,1.80,-0.79,EV < 2%,NO,4,1,0.7827,0.3265,2.5,1
