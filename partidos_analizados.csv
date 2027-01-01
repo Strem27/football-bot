@@ -516,3 +516,16 @@ f75d58e41afc77de7f5e1fbf892a579d,soccer_epl,2026-12-30T19:30:00Z,EPL,Manchester 
 7173e037440dfe4d2677523af25d7a9c,soccer_epl,2026-12-30T19:30:00Z,EPL,Newcastle United vs Nottingham Forest,2026-12-30 06:32,19,0.5121,Pinnacle,Under,2.06,0.52,EV < 2%,NO,4,1,0.7555,0.2910,2.5,1
 3a22512dccf13c475e6592e80fc898e3,soccer_epl,2026-12-30T20:15:00Z,EPL,Aston Villa vs Liverpool,2026-12-30 06:32,15,0.4558,mediana de 15 casas,Under,1.83,-0.41,EV < 2%,NO,7,1,0.8604,0.4558,3.5,1
 9c2249676e25040a6e28e430b8067ed3,soccer_epl,2026-12-30T20:15:00Z,EPL,Ipswich Town vs Chelsea,2026-12-30 06:32,15,0.5501,mediana de 15 casas,Over,1.80,-0.79,EV < 2%,NO,4,1,0.7827,0.3265,2.5,1
+13207f9928ae7f8b9c7649a7cd22d9db,soccer_epl,2027-01-01T20:00:00Z,EPL,Leeds United vs Everton,2027-01-01 06:57,16,0.4409,mediana de 16 casas,Under,1.77,-1.04,EV < 2%,NO,,,0.7003,0.2298,2.5,
+3db4d9ab526996b32653b5a59ab623f0,soccer_efl_champ,2027-01-01T12:30:00Z,Championship,Millwall vs Wolverhampton Wanderers,2027-01-01 06:57,18,0.5121,Pinnacle,Under,2.02,-1.44,EV < 2%,NO,,,0.7555,0.2910,2.5,
+0fa2c3a662fc40fbde07bccb020dac70,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Birmingham City vs Portsmouth,2027-01-01 06:57,17,0.4733,Pinnacle,Under,1.85,-2.56,EV < 2%,NO,,,0.7262,0.2569,2.5,
+9db614aa2f2d00917bc7e7b8f09b820c,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Derby County vs Blackburn Rovers,2027-01-01 06:57,18,0.4933,Pinnacle,Over,2.02,-0.39,EV < 2%,NO,,,0.7416,0.2743,2.5,
+f965485de2969e890fa437e73a1855f3,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Wrexham AFC vs Bolton Wanderers,2027-01-01 06:57,18,0.4733,Pinnacle,Under,1.91,0.60,EV < 2%,NO,,,0.7262,0.2569,2.5,
+8cc0bbc69d1a1b718352a3202ab8fee9,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Bristol City vs West Ham United,2027-01-01 06:57,18,0.5081,Pinnacle,Over,1.97,0.10,EV < 2%,NO,,,0.7526,0.2875,2.5,
+5b81cd2df3e19c274d7ffdd0519c5c16,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Southampton vs Cardiff City,2027-01-01 06:57,13,0.5340,mediana de 13 casas,Over,1.83,-2.27,EV < 2%,NO,,,0.8957,0.5340,3.5,
+5fb2429c81f14e98a729e6f7f5019f53,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Swansea City vs Charlton Athletic,2027-01-01 06:57,15,0.5711,mediana de 15 casas,Under,2.29,-1.62,EV < 2%,NO,,,0.7970,0.3471,2.5,
+464abd87432358deb60b0523b305bb33,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Norwich City vs Lincoln City,2027-01-01 06:57,16,0.5493,mediana de 16 casas,Over,1.81,-0.38,EV < 2%,NO,,,0.7822,0.3259,2.5,
+f94ca803c14a81b25a10017e849d67d4,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Middlesbrough vs Preston North End,2027-01-01 06:57,11,0.4240,mediana de 11 casas,Under,1.70,-2.08,EV < 2%,NO,,,0.8438,0.4240,3.5,
+876fa4d62384387aca6823494816dd84,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,Watford vs Queens Park Rangers,2027-01-01 06:57,16,0.5351,mediana de 16 casas,Under,2.14,-0.66,EV < 2%,NO,,,0.7722,0.3123,2.5,
+1bc2adecf74f1d68e8e32c5d96fdba5b,soccer_efl_champ,2027-01-01T15:00:00Z,Championship,West Bromwich Albion vs Stoke City,2027-01-01 06:57,16,0.4405,mediana de 16 casas,Over,2.25,-0.69,EV < 2%,NO,,,0.7000,0.2295,2.5,
+034a89f890744ec2a0a8d455e3990c1f,soccer_efl_champ,2027-01-01T17:30:00Z,Championship,Burnley vs Sheffield United,2027-01-01 06:57,18,0.5067,Pinnacle,Over,1.94,-1.66,EV < 2%,NO,,,0.7516,0.2862,2.5,
